@@ -1,4 +1,4 @@
-# AWS-Project-02: WordPress Hosting Architecture using AWS VPC, EC2, RDS, and S3
+# AWS-Project: WordPress Hosting Architecture using AWS VPC, EC2, RDS, and S3
 
 We are going to introduce an AWS architecture for an application. This is a complete application that you will build step by step. With each module you complete, you will add a new service or resource to your architecture. But before we start, let's look at the prerequisites.
 
