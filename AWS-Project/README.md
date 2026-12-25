@@ -336,6 +336,3 @@ Congratulations on successfully hosting a WordPress website on an EC2 instance! 
 Once the setup was complete, you accessed the WordPress admin dashboard, where you can manage and enhance your blog with various themes and plugins. This dashboard is a powerful tool that allows you to customize the appearance and functionality of your site to suit your needs.
 
 If you encounter any issues or have further questions about managing your WordPress site or AWS services, feel free to leave a message here. We are here to help you with any challenges you might face as you continue to develop and improve your website.
-### 📢 **Stay Connected**
-
-![Follow Me](https://imgur.com/2j7GSPs.png)
